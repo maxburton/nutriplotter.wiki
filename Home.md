@@ -23,7 +23,7 @@ _Leonidas Reppas_
 - [[Wireframes]]
 - [[Technologies Used|Technologies-Used]]
 - [[Requirements]]
-- [[Client|client]]
+- [[Client|Client]]
 
 
 #### Retrospectives
