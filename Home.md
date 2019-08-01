@@ -16,7 +16,7 @@ _Leonidas Reppas_
 ### [Slack](https://cs25project201819.slack.com/)
 
 -------
-### Wiki
+### Quick Links
 
 - [[General]]
 - [[Research]]
