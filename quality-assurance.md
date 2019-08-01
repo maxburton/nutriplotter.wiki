@@ -35,5 +35,5 @@ We gave the client the use of the app whilst still developing so they could use 
  
 Contained in the file is also our response to the feedback and what changes were made.
 
-#####Continuous Integration (CI)
+##### Continuous Integration (CI)
 After months of hard work trying to get CI to work with expo, (Proof of this can be seen in the continuous-integration branch) we finally managed to get it working via cloud in the last few days. Unfortunately we couldn't figure out how to generate a local build through CI, so we instead ran all test manually after every commit.
