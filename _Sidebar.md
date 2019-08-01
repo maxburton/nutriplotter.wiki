@@ -1,3 +1,4 @@
+# [[Home]]
 # [[Code Documentation|Code-Documentation]]
 ## Screens
 - [[Home Screen|Homescreen]]
