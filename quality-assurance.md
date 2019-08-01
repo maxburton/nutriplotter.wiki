@@ -20,7 +20,7 @@ There were issues with this system though:
 
 So Unit tests exist on the testing branch, but cannot be merged into master due to changes made for tests to run. Regression tests are merged into master and can be ran on that as do not require state rendering, so don't require code changes
 
-###### Test Running
+##### Test Running
 As we used jest for both instances of testing, we were able to run all of the test from command line with a single command. Running jest or npm test would make jest find all test files in the app directory and execute all ".test.js" files it found.
 
 ##### Peer Programming
