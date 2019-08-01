@@ -18,34 +18,32 @@ _Leonidas Reppas_
 -------
 ### Wiki
 
-- [General](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/general)
-- [Research](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/research)
-- [Wireframes](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Technical/wireframes)
-- [Technologies](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Technical/Technologies-Used)
-- [Requirements](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Technical/Requirements)
-- [Client](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/client)
+- [[General]]
+- [[Research]]
+- [[Wireframes]]
+- [[Technologies-Used]]
+- [[Requirements]]
+- [[Client]]
 
 
 #### Retrospectives
-- [Practice](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Retrospectives/Retrospective-Practice)
-- [Iteration 1](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Retrospectives/Retrospective-1)
-- [Iteration 2](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Retrospective-2)
-- [Iteration 3](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Retrospective-3)
-- [Iteration 4](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Retrospective-4)
+- [[Retrospective-Practice]]
+- [[Retrospective-1]]
+- [[Retrospective-2]]
+- [[Retrospective-3]]
+- [[Retrospective-4]]
 
 #### Progress Demonstrations
-- [Demonstration 1](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Progress%20Demonstrations/Demonstration-1)
-- [Demonstration 2](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Demonstration-2)
-- [Demonstration 3](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Demonstration-3)
-- [Demonstration 4](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Demonstration-4)
-- [[Requirements]]
+- [[Demonstration-1]]
+- [[Demonstration-2]]
+- [[Demonstration-3]]
+- [[Demonstration-4]]
 
 
-#### [Process Improvement](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Process-Improvement)
+#### [Process-Improvement]
 
 
-#### [Quality Assurance](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Quality%20Assurance)
+#### [Quality-Assurance]
 
 
-
-#### [Code Documentation](http://stgit.dcs.gla.ac.uk/tp3-2018-cs25/dissertation/wikis/Code%20Documentation)
+#### [Code-Documentation]
