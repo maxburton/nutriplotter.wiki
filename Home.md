@@ -23,27 +23,6 @@ _Leonidas Reppas_
 - [[Wireframes]]
 - [[Technologies Used|Technologies-Used]]
 - [[Requirements]]
-- [[Client|Client]]
-
-
-#### Retrospectives
-- [[Practice|Retrospective-Practice]]
-- [[Iteration 1|Retrospective-1]]
-- [[Iteration 2|Retrospective-2]]
-- [[Iteration 3|Retrospective-3]]
-- [[Iteration 4|Retrospective-4]]
-
-#### Progress Demonstrations
-- [[Demonstration 1|Demonstration-1]]
-- [[Demonstration 2|Demonstration-2]]
-- [[Demonstration 3|Demonstration-3]]
-- [[Demonstration 4|Demonstration-4]]
-
-
-#### [[Process Improvement|Process-Improvement]]
-
-
-#### [[Quality Assurance|Quality-Assurance]]
-
-
-#### [[Code Documentation|Code-Documentation]]
+- [[Process Improvement|Process-Improvement]]
+- [[Quality Assurance|Quality-Assurance]]
+- [[Code Documentation|Code-Documentation]]
