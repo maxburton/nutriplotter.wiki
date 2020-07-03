@@ -1,10 +1,11 @@
 # Setup
 
-## Local Testing
+## Local Testing/Publishing
+* Install node modules:
 `npm install`
+* Start metro runner:
 `expo start`
-
-## Publish to expo website
+* Publish app to Expo website:
 `expo publish`
 
 ## Troubleshooting
@@ -14,10 +15,10 @@
 ```
 error Invalid regular expression: /(.*\\__fixtures__\\.*|node_modules[\\\]react[\\\]dist[\\\].*|website\\node_modules\\.*|heapCapture\\bundle\.js|.*\\__tests__\\.*)$/: Unterminated character class.
 ```
-* try the following:
+**try the following:**
 > Got this issue today on windows, but don't need to downgrade node, just as discussed on stackoverflow just need to change some hashes on your project:
 
-`\node_modules\metro-config\src\defaults\blacklist.js`
+Navigate to `\node_modules\metro-config\src\defaults\blacklist.js` and find:
 ```
 var sharedBlacklist = [
   /node_modules[/\\]react[/\\]dist[/\\].*/,
