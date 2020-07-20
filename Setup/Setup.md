@@ -42,7 +42,9 @@ var sharedBlacklist = [
 Invariant Violation: ART has been removed from React Native
 ```
 This is due to react-native-pie being outdated and no longer supported.
+
 **try the following:**
+
 Navigate to Pie.js and change the import statements to:
 ```
 import React from 'react'
@@ -56,7 +58,9 @@ import { Surface, Shape, Path, Group } from '@react-native-community/art'
  Error with task: undefined is not an object (evaluating '_this.view._component.measureInWindow')
 ```
 This is due to react-navigation causing breaking changes, so a quick fix:
+
 **try the following:**
+
 Navigate to node_modules/react-native-safe-area-view/index.js and change the following:
 ```
 this.view._component.measureInWindow((winX, winY, winWidth, winHeight) => {
