@@ -10,4 +10,4 @@ This is due to using react navigation v4 instead of v5 (could cause many breakin
 Quick fix: in "nutriplotterapp/node_modules/react-native-safe-area-view/index.js" change
 this.view._component.measureInWindow((winX, winY, winWidth, winHeight) => {
 to
-this.view.getNode().measureInWindow((winX, winY, winWidth, winHeight) => {
+this.view.measureInWindow((winX, winY, winWidth, winHeight) => {
