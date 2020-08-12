@@ -1,3 +1,13 @@
 # Troubleshooting
 
 ## General
+
+### Error "global.colorTheme.navHeader undefined"
+This is due to the navigationOptions function being not being in arrow format. Simply change static navigationOptions(){ to static navigationOptions = () => ({
+
+### TaskQueue: Error with task: undefined is not an object (evaluating '_this.view._component.measureInWindow')
+This is due to using react navigation v4 instead of v5 (could cause many breaking changes).
+Quick fix: in "nutriplotterapp/node_modules/react-native-safe-area-view/index.js" change
+this.view._component.measureInWindow((winX, winY, winWidth, winHeight) => {
+to
+this.view.getNode().measureInWindow((winX, winY, winWidth, winHeight) => {

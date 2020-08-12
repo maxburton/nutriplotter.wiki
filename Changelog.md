@@ -2,6 +2,12 @@
 
 ## Pre-Release
 
+### v0.0.3
+
+* Fixed food list (off-by-one error), now displays correct foods
+* Adjusted size of pie chart for aesthetic improvements
+* "Back to plate" text in edit food component is now independant of scrollview (stays at top of modal)
+
 ### v0.0.2
 * Updated to Expo SDK 38
 * New pie chart library utilising SVGs (slices sorted alphabetically by group)
